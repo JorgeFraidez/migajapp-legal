@@ -35,8 +35,8 @@
       de eso en el código.
     </p>
     <p class="updated">
-      Última actualización: 16 de octubre de 2026 ·
-      Versión 1.0
+      Última actualización: 9 de diciembre de 2026 ·
+      Versión 1.1
     </p>
   </header>
 
@@ -108,7 +108,9 @@
       Ubicación, contactos, calendario, micrófono, cámara, salud, publicidad ni
       identificadores del dispositivo. La app no pide ninguno de esos permisos.
       Solo pide acceso a tu galería si guardas la imagen de tu racha, y a
-      notificaciones si activas los recordatorios.
+      notificaciones si activas los recordatorios. En Android, para elegir una
+      captura se usa el selector de fotos del sistema, que solo le entrega a la
+      app la imagen que tú eliges.
     </p>
   </section>
 
@@ -120,9 +122,10 @@
       asociada y no existe forma de que la consultemos.
     </p>
     <p>
-      Esa base está <strong>excluida del respaldo de iCloud</strong> a
-      propósito. Es una decisión con dos caras y conviene entender las dos: ni
-      Apple ni nadie recibe una copia, y a cambio, si pierdes el teléfono, lo
+      Esa base está <strong>excluida del respaldo de iCloud</strong> en iPhone y
+      <strong>del respaldo de Google</strong> en Android, a propósito. Es una
+      decisión con dos caras y conviene entender las dos: ni Apple, ni Google,
+      ni nadie recibe una copia, y a cambio, si pierdes el teléfono, lo
       restableces o cambias de dispositivo,
       <strong>tu diario y tu racha se pierden de forma definitiva</strong>.
       Nosotros no podemos devolvértelos porque nunca los tuvimos.
@@ -206,15 +209,22 @@
       </li>
       <li>
         <strong>RevenueCat</strong> — gestiona la suscripción. Recibe el
-        identificador seudónimo, el comprobante de compra que emite Apple y la
+        identificador seudónimo, el comprobante de compra que emite Apple o
+        Google Play y la
         dirección IP desde la que se conecta la app. No recibe identificadores
         de publicidad: esa recolección es opcional en su SDK y no la activamos.
         No recibe nada de tus conversaciones ni de tu diario.
       </li>
       <li>
-        <strong>Apple</strong> — distribuye la app y procesa los cobros. Lo que
-        Apple sepa de tu compra se rige por su propia política; nosotros no
-        vemos tu método de pago ni tu identidad.
+        <strong>Apple</strong> — distribuye la app y procesa los cobros en
+        iPhone. Lo que Apple sepa de tu compra se rige por su propia política;
+        nosotros no vemos tu método de pago ni tu identidad.
+      </li>
+      <li>
+        <strong>Google</strong> — distribuye la app por Google Play y procesa
+        los cobros en Android, incluida la prueba gratuita. Lo que Google sepa
+        de tu compra se rige por su propia política; nosotros no vemos tu
+        método de pago ni tu identidad.
       </li>
     </ul>
     <p>
@@ -243,8 +253,14 @@
       <li>
         <strong>El contador de análisis del día:</strong> un número asociado a
         tu identificador seudónimo y a la fecha, que se borra solo a las
-        <strong>48 horas</strong>. Es el único registro nuestro que sobrevive a
-        una petición.
+        <strong>48 horas</strong>.
+      </li>
+      <li>
+        <strong>Los reportes de una lectura:</strong> si reportas lo que
+        escribió la IA con el ícono de bandera, guardamos ese texto (que puede
+        citar frases de tu chat), el motivo que elegiste y la fecha, sin tu
+        identificador, durante <strong>180 días</strong>, para revisarlo.
+        Tu chat no se envía.
       </li>
       <li>
         <strong>Lo que conservan Cloudflare y Anthropic:</strong> sus registros
@@ -398,6 +414,11 @@
     <p>
       Los avisos se programan en tu teléfono; no se envían desde ningún
       servidor y no requieren que nadie sepa quién eres.
+    </p>
+    <p>
+      En Android, si estás en una prueba gratuita y tienes los avisos activados,
+      un día antes de que termine te llega un recordatorio de que se va a cobrar
+      y de cómo cancelarla.
     </p>
     <p>
       Ten presente que el resumen semanal
